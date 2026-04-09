@@ -6,6 +6,7 @@
     </transition>
   </router-view>
   <FooterBlock />
+  <AIChatWidget />
 </template>
 
 <script setup>
@@ -14,6 +15,7 @@ import { useI18n } from 'vue-i18n';
 import { useRoute } from 'vue-router';
 import NavBar from './components/NavBar.vue';
 import FooterBlock from './components/FooterBlock.vue';
+import AIChatWidget from './components/AIChatWidget.vue';
 
 const { t, locale } = useI18n();
 const route = useRoute();
