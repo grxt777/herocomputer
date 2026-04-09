@@ -14,11 +14,20 @@
         </h1>
         <p class="hero-desc">{{ $t('home.desc') }}</p>
         <div class="hero-actions">
-          <router-link to="/contacts" class="btn btn-primary">{{ $t('home.cta1') }}</router-link>
-          <router-link to="/services" class="arrow-link">{{ $t('home.cta2') }}</router-link>
+          <router-link to="/contacts" class="btn btn-primary btn-lg">{{ $t('home.cta1') }}</router-link>
+          <router-link to="/portfolio" class="btn btn-outline btn-lg">{{ $t('home.cta3') }}</router-link>
         </div>
       </div>
       <div class="hero-right">
+        <div class="hero-stat-block">
+          <p class="social-proof-title">{{ $t('home.trusted_by') }}</p>
+          <div class="social-proof-logos">
+            <div class="social-logo-wrap"><img src="/logos/Logo_VieON_2021.png" alt="VieON" /></div>
+            <div class="social-logo-wrap"><img src="/logos/octosells.png" alt="Octosells" /></div>
+            <div class="social-logo-wrap"><img src="/logos/yapteka.png" alt="Я+Аптека" /></div>
+            <div class="social-logo-wrap"><img src="/logos/zaym.svg" alt="Займ" /></div>
+          </div>
+        </div>
         <div class="hero-stat-block">
           <div class="hero-stat-num">{{ $t('home.stat1_num') }}</div>
           <div class="hero-stat-label">{{ $t('home.stat1_label') }}</div>
@@ -298,6 +307,41 @@ async function submitHomeForm() {
 </script>
 
 <style scoped>
+.hero-social-proof {
+  margin-top: 4.5rem;
+}
+.social-proof-title {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted2);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+.social-proof-logos {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.social-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  height: 46px; /* Увеличил с 32px до 46px */
+}
+.social-logo-wrap:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+.social-logo-wrap img {
+  max-height: 100%;
+  max-width: 160px; /* Увеличил максимальную ширину */
+  object-fit: contain;
+}
+
 .portfolio-home-preview {
   position: relative;
   width: 100%;
