@@ -18,7 +18,7 @@ php artisan route:cache
 php artisan view:cache
 
 # Run migrations
-php artisan migrate --force
+#php artisan migrate --force
 
 # Storage link
 php artisan storage:link --force 2>/dev/null || true
